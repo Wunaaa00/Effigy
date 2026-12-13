@@ -53,7 +53,7 @@ Unsaved pictures are quietly copied aside every couple of minutes. If your PC cr
 </td>
 <td valign="top">
 <b>Quiet and private</b><br>
-No account, no subscription, no ads and no tracking. Effigy never connects to the internet, and your pictures never leave your computer.
+No account, no subscription, no ads and no tracking. Your pictures never leave your computer, and the only thing Effigy ever asks the internet is whether there's a new version.
 </td>
 </tr>
 </table>
@@ -115,6 +115,7 @@ Open a RAW file and Effigy shows it in the **Camera RAW** window first, so the c
 
 - Rectangle and ellipse marquees, lasso and polygonal lasso, magic wand and Colour Range.
 - Feather, expand, contract, smooth and border, quick mask to paint a selection, and selections from a layer's transparency or its mask.
+- Layer via Copy and Layer via Cut, to lift a selection onto a layer of its own.
 - Free transform with scale, rotate, skew, distort and perspective; crop; image size and canvas size; rotate and flip the canvas or a single layer.
 </details>
 
@@ -170,10 +171,12 @@ Develop, Gaussian blur, motion blur, radial blur, unsharp mask, high pass, add n
 2. Run it and choose where to install. It installs just for you, so Windows won't ask for admin rights.
 3. Open **Effigy** from the Start menu or your desktop. Effigy project files (`.effigy`) will open in it when you double-click them.
 
+**Staying up to date:** when a new version comes out, Effigy offers it in the corner of the window. Click **Update**, keep working while it downloads, and it installs itself the next time Effigy restarts. You can also use **Help › Check for Updates**. (Effigy 1.0.0 came out before this was added, so if you have 1.0.0, download the newest version once from [Releases](../../releases/latest); it updates itself from then on.)
+
 > [!NOTE]
 > Effigy isn't code-signed yet, so Windows SmartScreen may say it "protected your PC" the first time. Click **More info**, then **Run anyway**. If you'd like to check the download first, compare it with the SHA-256 checksums published with each release.
 
-Prefer not to install anything? Each release also has a **portable zip**. Unzip it anywhere and run `Effigy.exe`.
+Prefer not to install anything? Each release also has a **portable zip**. Unzip it anywhere and run `Effigy.exe`. The portable copy can't replace itself, so when there's a new version it opens the download page instead.
 
 **Requirements:** Windows 10 or 11 (64-bit), a graphics card that supports DirectX 12 (most made since 2016, including Intel, AMD and NVIDIA), and about 400 MB of space. Everything Effigy needs is included.
 
@@ -190,6 +193,7 @@ Effigy uses the shortcuts you already know from Photoshop. All of them can be ch
 | <kbd>[</kbd> / <kbd>]</kbd> | Smaller or larger brush (add <kbd>Shift</kbd> for softer or harder) |
 | <kbd>Ctrl</kbd> + <kbd>T</kbd> | Free transform |
 | <kbd>Ctrl</kbd> + <kbd>J</kbd> | Duplicate the layer, or copy the selection to a new layer |
+| <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>J</kbd> | Cut the selection to a new layer |
 | <kbd>Ctrl</kbd> + <kbd>Z</kbd> / <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Z</kbd> | Undo and redo |
 | <kbd>Ctrl</kbd> + <kbd>A</kbd> / <kbd>D</kbd> / <kbd>Shift</kbd> + <kbd>I</kbd> | Select all, deselect, invert the selection |
 | <kbd>Q</kbd> | Quick mask |
@@ -200,7 +204,9 @@ Effigy uses the shortcuts you already know from Photoshop. All of them can be ch
 
 ## Your privacy
 
-Effigy has no account, no ads and no tracking, and it never connects to the internet. Your pictures, projects and settings stay on your computer. Settings, recent files and recovery copies live in `%APPDATA%\Effigy`.
+Effigy has no account, no ads and no tracking. Your pictures, projects and settings stay on your computer. Settings, recent files and recovery copies live in `%APPDATA%\Effigy`.
+
+The one time Effigy goes online is a little after it starts, to ask GitHub, where its releases are published, whether there's a newer version. That request carries nothing about you or your pictures, and nothing is downloaded unless you choose **Update**. To stop it, turn off **Check for a new version when Effigy starts** in **Edit › Preferences**.
 
 ## Uninstall
 
@@ -241,7 +247,13 @@ Every couple of minutes, Effigy copies any picture with unsaved changes aside. N
 <details>
 <summary><b>Does it work without an internet connection?</b></summary>
 <br>
-Yes. Effigy never connects to the internet, so it works the same on a train, in a cabin in the woods or on a PC that's never been online.
+Yes. Everything Effigy does works offline, so it's the same on a train, in a cabin in the woods or on a PC that's never been online. Without a connection it simply skips its check for a new version.
+</details>
+
+<details>
+<summary><b>How do I update Effigy?</b></summary>
+<br>
+You don't need to do anything: when there's a new version, Effigy offers it in the corner of its window. Choose <b>Update</b>, and it downloads in the background and installs the next time Effigy restarts. <b>Later</b> asks again next time, and <b>Skip this version</b> waits for the one after. Updates come only from this repository's Releases page, and each download is checked against its published checksum before it's installed.
 </details>
 
 <details>

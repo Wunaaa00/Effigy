@@ -2,6 +2,16 @@
 
 All notable changes to Effigy are listed here. Downloads for every version are on the [Releases](https://github.com/Wunaaa00/Effigy/releases) page.
 
+## 1.0.1 — 13 December 2026
+
+### Added
+- **Updates inside Effigy.** When a new version is released, Effigy offers it in the corner of the window: download it while you keep working, and it installs the next time Effigy restarts. Choose Later or Skip this version, check any time from Help › Check for Updates, or turn checking off in Preferences. The portable copy opens the download page instead.
+- **Layer › Layer via Cut** (Ctrl+Shift+J) moves the selected pixels onto a new layer in the same place, as one step.
+
+### Fixed
+- Cutting or copying from a layer with nothing inside the selection did nothing visible, while quietly emptying the clipboard and adding an empty step to History. It now says which layer it looked at, and leaves the clipboard and History alone. (This most often happened straight after pasting, when the pasted layer is the one selected.)
+- Keyboard shortcuts were ignored on keyboards, remote desktops and on-screen keyboards that don't report which physical key was pressed.
+
 ## 1.0.0 — 10 December 2026
 
 The first public release.
